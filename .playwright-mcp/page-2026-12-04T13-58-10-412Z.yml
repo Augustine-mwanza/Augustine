@@ -1,0 +1,41 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - button "Home" [ref=e3]
+    - button "Projects" [ref=e4]
+    - button "Contacts" [ref=e5]
+  - generic [ref=e6]:
+    - generic [ref=e8]:
+      - button "View My Projects" [ref=e9]
+      - button "Contacts" [ref=e10]
+    - paragraph [ref=e11]: Hi! Am Augustine Mwanza
+    - paragraph [ref=e12]: I'm a Data Analyst, Desktop App Developer and a Web Developer
+    - paragraph [ref=e13]: I can Anlyse large Volumes of Data Using Python and Excel
+    - paragraph [ref=e14]: "I'm Familiar with the following programming languages:"
+    - list [ref=e15]:
+      - listitem [ref=e16]: Python
+      - listitem [ref=e17]: HTML/CSS
+      - listitem [ref=e18]: React
+      - listitem [ref=e19]: TypeScript
+      - listitem [ref=e20]: JavaScript
+      - listitem [ref=e21]: MS Office
+      - listitem [ref=e22]: PostgreSQL
+    - paragraph [ref=e23]: "SKILLS:"
+    - list [ref=e24]:
+      - listitem [ref=e25]: Image Compression
+      - listitem [ref=e26]: Fronted Development
+      - listitem [ref=e27]: Data Analysis
+      - listitem [ref=e28]: Backend Development
+    - paragraph [ref=e29]: Python Libraries for Analysis and image compresssion
+    - list [ref=e31]:
+      - listitem [ref=e32]: Numpy
+      - listitem [ref=e33]: Scipy
+      - listitem [ref=e34]: Matplotlib
+      - listitem [ref=e35]: Sympy
+      - listitem [ref=e36]: SK-Learn
+    - paragraph [ref=e37]: "ADDITIONAL SKILLS:"
+    - generic [ref=e38]: Carpentry and Fittings
+    - paragraph [ref=e39]
+  - contentinfo [ref=e40]:
+    - text: © 2026 Developed By
+    - link "Augustine Mwanza" [ref=e41] [cursor=pointer]:
+      - /url: https://wa.me/254712051504
